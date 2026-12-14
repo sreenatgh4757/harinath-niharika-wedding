@@ -1,0 +1,430 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Harinath &amp; Niharika, Wedding Invitation</title>
+<meta name="description" content="With the blessings of Sri Sita Rama, you are invited to the wedding of Harinath Reddy and Niharika Reddy, 20 December 2026.">
+<meta name="theme-color" content="#0d0806">
+<!-- After hosting, set og:image to a full https:// URL (for example https://your-site/assets/couple.jpg) so WhatsApp shows a picture. -->
+<meta property="og:title" content="Harinath &amp; Niharika, Wedding Invitation">
+<meta property="og:description" content="You are invited. 20 December 2026, Hyderabad.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Marcellus&family=Mukta:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="preload" as="image" href="assets/ram-mandir.jpg">
+<style>
+:root{
+  --black:#0d0806;
+  --ivory:#fbf3e6;
+  --cream:#f3e3c8;
+  --gold:#e8b85c;
+  --gold-hi:#ffdf9e;
+  --saffron:#f0801f;
+  --maroon:#5b1220;
+  --head:"Marcellus","Trajan Pro",Georgia,serif;
+  --body:"Mukta",system-ui,-apple-system,sans-serif;
+  --ease:cubic-bezier(.2,.75,.2,1);
+}
+*{box-sizing:border-box;margin:0;padding:0;-webkit-tap-highlight-color:transparent}
+html{background:var(--black);-webkit-text-size-adjust:100%}
+body{background:var(--black);color:var(--ivory);font-family:var(--body);font-size:19px;line-height:1.55;overflow-x:hidden}
+body.locked{overflow:hidden;height:100svh}
+img{display:block}
+button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}
+a{color:inherit}
+:focus-visible{outline:3px solid var(--gold);outline-offset:3px;border-radius:8px}
+
+/* ============ Opening title sequence ============ */
+#intro{position:fixed;inset:0;z-index:80;background:var(--black);display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding:0 28px;transition:opacity 1.4s ease}
+#intro.gone{opacity:0;pointer-events:none}
+.bar{position:fixed;left:0;right:0;height:11svh;background:#000;z-index:85;transition:transform 1.6s cubic-bezier(.7,0,.2,1)}
+.bar.t{top:0}.bar.b{bottom:0}
+body.rolling .bar.t{transform:translateY(-100%)}
+body.rolling .bar.b{transform:translateY(100%)}
+.i-line{opacity:0;animation:rise 1.4s var(--ease) forwards}
+.i-om{font-family:var(--head);font-size:1.05rem;letter-spacing:.3em;color:var(--gold);animation-delay:.4s}
+.i-from{font-size:1.15rem;color:#d9c7ad;margin-top:30px;animation-delay:1.3s}
+.i-title{font-family:var(--head);font-size:clamp(2rem,9vw,2.6rem);line-height:1.2;color:var(--ivory);margin-top:8px;animation-delay:1.9s}
+.i-dear{font-size:1.15rem;color:var(--gold-hi);margin-top:14px;animation-delay:2.4s}
+.begin{margin-top:42px;display:inline-flex;align-items:center;gap:12px;padding:17px 30px;border-radius:999px;border:1px solid rgba(232,184,92,.7);
+  font-family:var(--head);font-size:1.1rem;letter-spacing:.1em;color:var(--gold-hi);background:rgba(232,184,92,.08);animation-delay:3s}
+.begin .ring{width:10px;height:10px;border-radius:50%;background:var(--gold);box-shadow:0 0 0 0 rgba(232,184,92,.7);animation:ping 1.8s infinite}
+.i-note{margin-top:14px;font-size:.92rem;color:#a99780;animation-delay:3.3s}
+
+/* ============ Stacked cinematic slides ============ */
+.slide{position:sticky;top:0;height:100svh;overflow:hidden}
+.card{position:absolute;inset:0;overflow:hidden;background:var(--black);transform-origin:50% 0;will-change:transform,filter}
+.slide:not(:first-child) .card{border-radius:22px 22px 0 0;box-shadow:0 -24px 50px rgba(0,0,0,.6)}
+.media{position:absolute;inset:0;overflow:hidden}
+.media img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;will-change:transform}
+.scrim{position:absolute;inset:0;pointer-events:none}
+.copy{position:absolute;left:0;right:0;padding:0 26px;text-align:center}
+.copy.bottom{bottom:calc(7svh + env(safe-area-inset-bottom))}
+.copy.center{top:50%;translate:0 -50%}
+.copy.top{top:calc(8svh + env(safe-area-inset-top))}
+[data-r]{will-change:transform,opacity}
+.label{font-family:var(--head);font-size:.95rem;letter-spacing:.24em;text-transform:uppercase;color:var(--gold)}
+.title{font-family:var(--head);font-weight:400;font-size:clamp(2.3rem,10.5vw,3.1rem);line-height:1.1;color:var(--ivory);text-shadow:0 4px 24px rgba(0,0,0,.6)}
+.names{font-family:var(--head);font-weight:400;font-size:clamp(2.9rem,14vw,4.1rem);line-height:1;letter-spacing:.06em;text-transform:uppercase;color:var(--ivory);text-shadow:0 6px 30px rgba(0,0,0,.7)}
+.names .and{display:block;font-size:.42em;letter-spacing:.3em;color:var(--gold-hi);margin:12px 0}
+.text{font-size:1.15rem;color:#f1e3cf;max-width:30ch;margin:12px auto 0;text-shadow:0 2px 12px rgba(0,0,0,.7)}
+.rule{width:64px;height:1px;margin:18px auto;background:linear-gradient(90deg,transparent,var(--gold),transparent)}
+.date-pill{display:inline-block;margin-top:20px;font-family:var(--head);font-size:1.15rem;letter-spacing:.2em;color:var(--gold-hi);padding:8px 0;border-top:1px solid rgba(232,184,92,.6);border-bottom:1px solid rgba(232,184,92,.6)}
+.cue{margin-top:26px;font-size:.95rem;color:#d9c7ad;display:flex;flex-direction:column;align-items:center;gap:4px}
+.cue svg{animation:bob 1.6s ease-in-out infinite}
+
+.who{font-family:var(--head);font-size:1rem;letter-spacing:.3em;text-transform:uppercase;color:var(--gold-hi)}
+.person{font-family:var(--head);font-weight:400;font-size:clamp(2.2rem,10vw,2.9rem);line-height:1.1;margin-top:6px;text-shadow:0 4px 24px rgba(0,0,0,.7)}
+.honor{font-size:1.05rem;color:var(--gold-hi);margin-top:10px}
+.parents{font-size:1.08rem;color:#eadbc4;max-width:30ch;margin:8px auto 0;text-shadow:0 2px 10px rgba(0,0,0,.8)}
+
+.garland{position:absolute;top:-2svh;width:30vw;max-width:150px;height:auto;z-index:2;transform-origin:50% 0;animation:sway 5s ease-in-out infinite;filter:drop-shadow(0 10px 14px rgba(0,0,0,.5))}
+.garland.l{left:-4vw}.garland.r{right:-4vw;animation-delay:-2.5s}
+
+/* Date */
+.big-date{font-family:var(--head);font-size:clamp(6.5rem,34vw,9rem);line-height:.9;color:var(--gold-hi);text-shadow:0 0 40px rgba(255,170,60,.45)}
+.month{font-family:var(--head);font-size:clamp(1.6rem,7.5vw,2.1rem);letter-spacing:.14em;text-transform:uppercase}
+.day{font-size:1.25rem;font-weight:600;color:#fff;margin-top:4px;text-shadow:0 2px 12px #000}
+.muh{display:inline-block;margin-top:18px;padding:10px 20px;border-radius:12px;background:rgba(10,6,4,.7);backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px);border:1px solid rgba(232,184,92,.45);font-size:1.15rem;color:var(--gold-hi)}
+.count{display:flex;justify-content:center;gap:8px;margin-top:22px}
+.count div{min-width:70px;padding:8px 4px;border-radius:12px;background:rgba(0,0,0,.35);border:1px solid rgba(255,255,255,.14);backdrop-filter:blur(6px);-webkit-backdrop-filter:blur(6px)}
+.count b{display:block;font-family:var(--head);font-weight:400;font-size:1.8rem;line-height:1.15;color:var(--ivory)}
+.count span{font-size:.85rem;color:#cdbba2}
+
+/* Events */
+.ev{margin:0 auto;max-width:390px;padding:26px 22px 22px;border-radius:24px;background:rgba(18,10,8,.55);border:1px solid rgba(232,184,92,.35);
+  backdrop-filter:blur(14px) saturate(1.2);-webkit-backdrop-filter:blur(14px) saturate(1.2);box-shadow:0 20px 50px rgba(0,0,0,.45)}
+.ev .title{font-size:clamp(2.2rem,10vw,2.7rem)}
+.ev-when{font-size:1.25rem;font-weight:600;margin-top:8px}
+.ev-time{font-size:1.15rem;color:var(--gold-hi)}
+.ev-venue{font-family:var(--head);font-size:1.5rem;line-height:1.2;margin-top:2px}
+.ev-city{font-size:1.05rem;color:#dccab0}
+.maps{position:relative;display:flex;align-items:center;justify-content:center;gap:10px;width:100%;margin-top:18px;padding:17px 20px;border-radius:999px;overflow:hidden;isolation:isolate;
+  text-decoration:none;font-weight:700;font-size:1.15rem;color:#fff;background:linear-gradient(135deg,#ffa63d,#f0801f 45%,#c8501a);
+  box-shadow:0 12px 26px rgba(240,128,31,.45),inset 0 1px 0 rgba(255,255,255,.45);animation:glow 2.2s ease-out infinite}
+.maps::after{content:"";position:absolute;top:0;bottom:0;width:40%;left:-60%;z-index:-1;transform:skewX(-20deg);background:linear-gradient(90deg,transparent,rgba(255,255,255,.55),transparent);animation:glint 2.8s 1s ease-in-out infinite}
+.maps svg{animation:hop 1.3s ease-in-out infinite}
+.cal{display:inline-flex;align-items:center;gap:8px;margin-top:8px;min-height:46px;padding:8px 12px;font-weight:600;font-size:1rem;color:#e7d6bd;text-decoration:underline;text-underline-offset:4px}
+
+/* Closing */
+.host{font-family:var(--head);font-size:1.3rem;line-height:1.35;color:var(--gold-hi);margin-top:14px;max-width:24ch;margin-left:auto;margin-right:auto}
+.host-actions{display:flex;justify-content:center;gap:10px;margin-top:8px}
+.chip{display:inline-flex;align-items:center;padding:9px 18px;min-height:44px;border-radius:999px;border:1px solid rgba(232,184,92,.6);text-decoration:none;font-weight:600}
+.share{display:inline-flex;align-items:center;gap:10px;margin-top:26px;padding:15px 26px;min-height:50px;border-radius:999px;text-decoration:none;font-weight:700;color:var(--black);background:linear-gradient(180deg,#ffe7b0,#e8b85c)}
+
+/* ============ Film layers ============ */
+#bokeh,#grain,#leak,#vignette{position:fixed;inset:0;pointer-events:none}
+#bokeh{z-index:60;width:100%;height:100%}
+#leak{z-index:61;mix-blend-mode:screen;opacity:0;
+  background:radial-gradient(60% 40% at 0% 20%,rgba(255,140,40,.85),transparent 70%),radial-gradient(50% 35% at 100% 70%,rgba(255,90,90,.6),transparent 70%),radial-gradient(40% 30% at 70% 0%,rgba(255,220,140,.7),transparent 70%)}
+#vignette{z-index:62;background:radial-gradient(ellipse at 50% 50%,transparent 55%,rgba(0,0,0,.55) 100%)}
+#grain{z-index:63;opacity:.08;mix-blend-mode:overlay;background-size:160px 160px}
+.dots{position:fixed;right:9px;top:50%;translate:0 -50%;z-index:64;display:grid;gap:9px}
+.dots i{width:5px;height:5px;border-radius:50%;background:rgba(255,255,255,.35);transition:transform .3s,background .3s}
+.dots i.on{background:var(--gold-hi);transform:scale(1.8)}
+#music{position:fixed;right:14px;bottom:calc(14px + env(safe-area-inset-bottom));z-index:70;width:48px;height:48px;border-radius:50%;display:grid;place-items:center;
+  background:rgba(20,12,8,.6);border:1px solid rgba(232,184,92,.5);color:var(--gold-hi);backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px)}
+#music[hidden]{display:none}
+#music .eq{display:flex;gap:3px;align-items:flex-end;height:16px}
+#music .eq i{width:3px;background:currentColor;border-radius:2px;animation:eq 1s ease-in-out infinite}
+#music .eq i:nth-child(2){animation-delay:-.3s}#music .eq i:nth-child(3){animation-delay:-.6s}
+#music.muted .eq i{animation:none;height:3px}
+
+@keyframes rise{from{opacity:0;transform:translateY(16px);filter:blur(6px)}to{opacity:1;transform:none;filter:none}}
+@keyframes ping{70%,100%{box-shadow:0 0 0 12px rgba(232,184,92,0)}}
+@keyframes bob{0%,100%{transform:translateY(0)}50%{transform:translateY(6px)}}
+@keyframes sway{0%,100%{transform:rotate(2.5deg)}50%{transform:rotate(-2.5deg)}}
+@keyframes glow{0%{box-shadow:0 12px 26px rgba(240,128,31,.45),0 0 0 0 rgba(255,166,61,.7)}70%,100%{box-shadow:0 12px 26px rgba(240,128,31,.45),0 0 0 18px rgba(255,166,61,0)}}
+@keyframes glint{0%{left:-60%}55%,100%{left:130%}}
+@keyframes hop{0%,100%{transform:translateY(0)}40%{transform:translateY(-5px)}}
+@keyframes eq{0%,100%{height:4px}50%{height:16px}}
+@media (prefers-reduced-motion:reduce){
+  *,*::before,*::after{animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important}
+  .i-line{opacity:1}
+}
+</style>
+</head>
+<body class="locked">
+
+<div class="bar t" aria-hidden="true"></div><div class="bar b" aria-hidden="true"></div>
+
+<!-- ============ Opening ============ -->
+<section id="intro" aria-label="Opening">
+  <p class="i-line i-om">|| Jai Shri Ram ||</p>
+  <p class="i-line i-from">The Bokkalapally family</p>
+  <p class="i-line i-title">invites you to a wedding</p>
+  <p class="i-line i-dear" id="dear" hidden></p>
+  <button class="i-line begin" id="begin" type="button"><span class="ring" aria-hidden="true"></span>Open the invitation</button>
+</section>
+
+<main id="film">
+  <!-- 1. Title -->
+  <section class="slide" aria-label="Harinath and Niharika"><div class="card">
+    <div class="media"><img data-kb src="assets/ram-mandir.jpg" alt="Shri Ram Janmabhoomi Mandir, Ayodhya, at sunset" style="object-position:50% 45%"></div>
+    <div class="scrim" style="background:linear-gradient(180deg,rgba(13,8,6,.35) 0%,transparent 30%,rgba(13,8,6,.55) 55%,rgba(13,8,6,.95) 100%)"></div>
+    <div class="copy bottom">
+      <p class="label" data-r>Srirasthu · Shubhamasthu · Avignamasthu</p>
+      <h1 class="names" data-r style="margin-top:18px">Harinath<span class="and">and</span>Niharika</h1>
+      <p class="date-pill" data-r>20 · 12 · 2026</p>
+      <p class="cue" data-r>Scroll up slowly<svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></p>
+    </div>
+  </div></section>
+
+  <!-- 2. Couple -->
+  <section class="slide" aria-label="The couple"><div class="card">
+    <div class="media"><img data-kb src="assets/couple.jpg" alt="Harinath and Niharika in wedding garlands" style="object-position:50% 25%"></div>
+    <img class="garland l" src="assets/garland.png" alt="" aria-hidden="true"><img class="garland r" src="assets/garland.png" alt="" aria-hidden="true">
+    <div class="scrim" style="background:linear-gradient(180deg,transparent 45%,rgba(13,8,6,.6) 68%,rgba(13,8,6,.95) 100%)"></div>
+    <div class="copy bottom">
+      <p class="label" data-r>With the blessings of Sri Sita Rama</p>
+      <h2 class="title" data-r style="margin-top:10px">Two families,<br>one celebration</h2>
+    </div>
+  </div></section>
+
+  <!-- 3. Groom -->
+  <section class="slide" aria-label="The groom"><div class="card">
+    <div class="media"><img data-kb src="assets/groom.jpg" alt="Harinath Reddy, the groom" style="object-position:40% 20%"></div>
+    <div class="scrim" style="background:linear-gradient(180deg,transparent 48%,rgba(13,8,6,.65) 70%,rgba(13,8,6,.96) 100%)"></div>
+    <div class="copy bottom">
+      <p class="who" data-r>The Groom</p>
+      <p class="honor" data-r>Chi.</p>
+      <h2 class="person" data-r>Harinath Reddy</h2>
+      <p class="parents" data-r>Second son of Smt. &amp; Sri Bokkalapally Laxmi Saritha – Thirupathi Reddy</p>
+    </div>
+  </div></section>
+
+  <!-- 4. Bride -->
+  <section class="slide" aria-label="The bride"><div class="card">
+    <div class="media"><img data-kb src="assets/bride.jpg" alt="Niharika Reddy, the bride" style="object-position:50% 18%"></div>
+    <div class="scrim" style="background:linear-gradient(180deg,transparent 48%,rgba(13,8,6,.65) 70%,rgba(13,8,6,.96) 100%)"></div>
+    <div class="copy bottom">
+      <p class="who" data-r>The Bride</p>
+      <p class="honor" data-r>Chi. La. Sow.</p>
+      <h2 class="person" data-r>Niharika Reddy</h2>
+      <p class="parents" data-r>Only daughter of Smt. Muchinthala Sathya &amp; Late Muchinthala Ramakrishna Reddy</p>
+    </div>
+  </div></section>
+
+  <!-- 5. Invitation -->
+  <section class="slide" aria-label="Invitation"><div class="card">
+    <div class="media"><img data-kb src="assets/ghat.jpg" alt="Ghats on the river lit with hundreds of diyas at dusk" style="object-position:28% 50%"></div>
+    <div class="scrim" style="background:rgba(13,8,6,.55)"></div>
+    <div class="copy center">
+      <p class="label" data-r>Om Namo Venkateshaya Namaha</p>
+      <div class="rule" data-r></div>
+      <h2 class="title" data-r>You are invited</h2>
+      <p class="text" data-r>We solicit your gracious presence and blessings, with family and friends, on the auspicious occasion of the marriage of our second son.</p>
+    </div>
+  </div></section>
+
+  <!-- 6. Date -->
+  <section class="slide" aria-label="Wedding date"><div class="card" style="background:#000">
+    <div class="media"><img data-kb src="assets/flame.jpg" alt="" style="object-position:50% 50%;opacity:.5"></div>
+    <div class="scrim" style="background:radial-gradient(ellipse at 50% 55%,rgba(0,0,0,.35) 0%,rgba(0,0,0,.8) 65%)"></div>
+    <div class="copy center">
+      <p class="label" data-r>The auspicious moment</p>
+      <p class="big-date" data-r>20</p>
+      <p class="month" data-r>December 2026</p>
+      <p class="day" data-r>Sunday</p>
+      <p class="muh" data-r>Muhurtham 8:19 a.m. · Dhanur Lagnam</p>
+      <div class="count" data-r id="count" aria-label="Countdown to the muhurtham">
+        <div><b id="cd-d">0</b><span>days</span></div><div><b id="cd-h">0</b><span>hours</span></div><div><b id="cd-m">0</b><span>minutes</span></div><div><b id="cd-s">0</b><span>seconds</span></div>
+      </div>
+    </div>
+  </div></section>
+
+  <!-- 7–8. Events (filled from CONFIG) -->
+  <section class="slide" aria-label="Muhurtham venue"><div class="card">
+    <div class="media"><img data-kb src="assets/mandap.jpg" alt="A wedding mandap decorated with jasmine and flowers" style="object-position:50% 40%"></div>
+    <div class="scrim" style="background:linear-gradient(180deg,rgba(13,8,6,.2),rgba(13,8,6,.7))"></div>
+    <div class="copy bottom" id="ev0"></div>
+  </div></section>
+
+  <section class="slide" aria-label="Reception venue"><div class="card">
+    <div class="media"><img data-kb src="assets/steps.jpg" alt="Temple steps lit with oil lamps at night" style="object-position:40% 50%"></div>
+    <div class="scrim" style="background:linear-gradient(180deg,rgba(13,8,6,.2),rgba(13,8,6,.7))"></div>
+    <div class="copy bottom" id="ev1"></div>
+  </div></section>
+
+  <!-- 9. Closing -->
+  <section class="slide" aria-label="Invited by"><div class="card">
+    <div class="media"><img data-kb src="assets/bride-gate.jpg" alt="Niharika walking through a heritage gateway" style="object-position:50% 40%"></div>
+    <div class="scrim" style="background:linear-gradient(180deg,rgba(13,8,6,.55),rgba(13,8,6,.88) 55%,rgba(13,8,6,.97))"></div>
+    <div class="copy center">
+      <p class="label" data-r>With warm regards</p>
+      <h2 class="title" data-r style="margin-top:8px">Your presence is our blessing</h2>
+      <div id="hosts"></div>
+      <p class="text" data-r style="margin-top:20px">With best compliments from Near &amp; Dear</p>
+      <a class="share" data-r id="share" href="#" target="_blank" rel="noopener">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12a8.5 8.5 0 0 1-12.4 7.5L3 21l1.6-5.4A8.5 8.5 0 1 1 21 12z"/></svg>Share on WhatsApp</a>
+    </div>
+  </div></section>
+</main>
+
+<nav class="dots" id="dots" aria-hidden="true"></nav>
+<canvas id="bokeh" aria-hidden="true"></canvas>
+<div id="leak" aria-hidden="true"></div>
+<div id="vignette" aria-hidden="true"></div>
+<div id="grain" aria-hidden="true"></div>
+<button id="music" type="button" hidden aria-label="Turn music off"><span class="eq" aria-hidden="true"><i></i><i></i><i></i></span></button>
+<noscript><p style="padding:40px;font-size:20px">This invitation needs JavaScript. Please open the link in your phone's browser.</p></noscript>
+
+<script>
+/* =====================================================================
+   EDIT HERE: phone numbers, map links and music.
+   - phone: digits with country code, e.g. "919876543210" ("" hides the buttons)
+   - map: paste the exact Google Maps "Share > Copy link" URL for a precise pin
+   - music: none for now. To add a song later: save it as assets/music.mp3, then set  music:"assets/music.mp3"  below.
+   ===================================================================== */
+const CONFIG = {
+  events: [
+    { id:"muhurtham", label:"The wedding", title:"Muhurtham", date:"Sunday, 20 December 2026", time:"8:19 a.m. · Dhanur Lagnam",
+      venue:"A.S.R. Convention Hall", city:"Munuganoor, Hayath Nagar, Hyderabad",
+      map:"https://www.google.com/maps/search/?api=1&query=" + encodeURIComponent("A.S.R. Convention Hall, Munuganoor, Hayath Nagar, Hyderabad"),
+      startUTC:"20261220T024900Z", endUTC:"20261220T064900Z" },
+    { id:"reception", label:"Celebrate with us", title:"Reception", date:"Tuesday, 22 December 2026", time:"6:00 p.m. onwards",
+      venue:"A.T.R. Convention", city:"Kurnool Road, Kothakota, Wanaparthy Dist.",
+      map:"https://www.google.com/maps/search/?api=1&query=" + encodeURIComponent("A.T.R. Convention, Kurnool Road, Kothakota, Wanaparthy"),
+      startUTC:"20261222T123000Z", endUTC:"20261222T153000Z" }
+  ],
+  hosts: [
+    { name:"Smt. & Sri Bokkalapally Laxmi Saritha – Thirupathi Reddy", phone:"" },
+    { name:"Smt. & Sri Bokkalapally Meghana – Srinath Reddy", phone:"" }
+  ],
+  muhurthamUTC:"2026-12-20T02:49:00Z",
+  music:""
+};
+/* ===================================================================== */
+
+const $ = s => document.querySelector(s);
+const clamp = (v, a = 0, b = 1) => Math.min(b, Math.max(a, v));
+const reduce = matchMedia("(prefers-reduced-motion: reduce)").matches;
+const esc = s => String(s).replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+
+/* ---------- Content from CONFIG ---------- */
+const pin = `<svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2C7.6 2 4 5.5 4 9.8 4 15.6 12 22 12 22s8-6.4 8-12.2C20 5.5 16.4 2 12 2zm0 10.5a3 3 0 1 1 0-6 3 3 0 0 1 0 6z"/></svg>`;
+const calIcon = `<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M8 3v4M16 3v4M3 10h18"/></svg>`;
+CONFIG.events.forEach((e, i) => $("#ev" + i).innerHTML = `
+  <div class="ev">
+    <p class="label" data-r>${esc(e.label)}</p>
+    <h2 class="title" data-r>${esc(e.title)}</h2>
+    <p class="ev-when" data-r>${esc(e.date)}</p>
+    <p class="ev-time" data-r>${esc(e.time)}</p>
+    <div class="rule" data-r style="margin:14px auto"></div>
+    <p class="ev-venue" data-r>${esc(e.venue)}</p>
+    <p class="ev-city" data-r>${esc(e.city)}</p>
+    <a class="maps" data-r href="${esc(e.map)}" target="_blank" rel="noopener" aria-label="Open ${esc(e.venue)} in Google Maps">${pin}Open in Google Maps</a>
+    <button class="cal" data-r type="button" data-ev="${i}">${calIcon}Add to calendar</button>
+  </div>`);
+$("#hosts").innerHTML = CONFIG.hosts.map(h => { const p = (h.phone || "").replace(/\D/g, "");
+  return `<p class="host" data-r>${esc(h.name)}</p>${p ? `<div class="host-actions" data-r><a class="chip" href="tel:+${p}">Call</a><a class="chip" href="https://wa.me/${p}" target="_blank" rel="noopener">WhatsApp</a></div>` : ""}`; }).join("");
+const to = new URLSearchParams(location.search).get("to");
+if (to) { const d = $("#dear"); d.textContent = "Dear " + to.slice(0, 40); d.hidden = false; }
+
+/* ---------- Film grain: a few pre-rendered noise frames, cycled ---------- */
+(function grain() { if (reduce) return; const frames = [];
+  for (let f = 0; f < 4; f++) { const c = document.createElement("canvas"); c.width = c.height = 160; const g = c.getContext("2d"), im = g.createImageData(160, 160);
+    for (let i = 0; i < im.data.length; i += 4) { const v = Math.random() * 255; im.data[i] = im.data[i + 1] = im.data[i + 2] = v; im.data[i + 3] = 255; }
+    g.putImageData(im, 0, 0); frames.push(`url(${c.toDataURL()})`); }
+  const el = $("#grain"); let k = 0; setInterval(() => { el.style.backgroundImage = frames[k++ % 4]; el.style.backgroundPosition = `${Math.random() * 160}px ${Math.random() * 160}px`; }, 90); })();
+
+/* ---------- Golden bokeh that drifts with the scroll; scrolling up releases a rising shimmer ---------- */
+const bk = $("#bokeh"), bg = bk.getContext("2d"); let BW, BH, dots = [], sparks = [], vel = 0, lastY = 0;
+function bsize() { const d = Math.min(devicePixelRatio || 1, 2); BW = innerWidth; BH = innerHeight; bk.width = BW * d; bk.height = BH * d; bg.setTransform(d, 0, 0, d, 0, 0); }
+bsize(); addEventListener("resize", bsize);
+for (let i = 0; i < 26; i++) dots.push({ x: Math.random() * innerWidth, y: Math.random() * innerHeight, r: 3 + Math.random() * 14, a: .05 + Math.random() * .16, z: .3 + Math.random() * .9, ph: Math.random() * 6 });
+function bokehLoop() {
+  bg.clearRect(0, 0, BW, BH); vel *= .9;
+  for (const d of dots) { d.ph += .01; d.y -= (.15 + vel * .05) * d.z; d.x += Math.sin(d.ph) * .15;
+    if (d.y < -30) d.y = BH + 30; if (d.y > BH + 30) d.y = -30;
+    const g = bg.createRadialGradient(d.x, d.y, 0, d.x, d.y, d.r); g.addColorStop(0, `rgba(255,214,140,${d.a})`); g.addColorStop(.7, `rgba(255,180,80,${d.a * .5})`); g.addColorStop(1, "rgba(255,160,60,0)");
+    bg.fillStyle = g; bg.beginPath(); bg.arc(d.x, d.y, d.r, 0, 6.283); bg.fill(); }
+  for (let i = sparks.length - 1; i >= 0; i--) { const s = sparks[i]; s.x += s.vx; s.y += s.vy; s.vy *= .985; s.life -= .014;
+    if (s.life <= 0) { sparks.splice(i, 1); continue; }
+    bg.globalAlpha = s.life; bg.fillStyle = "#ffe7b0"; bg.shadowColor = "#ffcf6a"; bg.shadowBlur = 10;
+    bg.beginPath(); bg.moveTo(s.x, s.y - s.r * 2.4); bg.lineTo(s.x + s.r * .5, s.y); bg.lineTo(s.x, s.y + s.r * 2.4); bg.lineTo(s.x - s.r * .5, s.y); bg.closePath(); bg.fill();
+    bg.beginPath(); bg.moveTo(s.x - s.r * 2.4, s.y); bg.lineTo(s.x, s.y + s.r * .5); bg.lineTo(s.x + s.r * 2.4, s.y); bg.lineTo(s.x, s.y - s.r * .5); bg.closePath(); bg.fill();
+    bg.globalAlpha = 1; bg.shadowBlur = 0; }
+  requestAnimationFrame(bokehLoop); }
+if (!reduce) requestAnimationFrame(bokehLoop);
+function onScrollMagic(v) { vel = clamp(vel + v * .2, -40, 40);
+  if (reduce) return; const n = Math.min(12, Math.abs(v) / 5 | 0);
+  for (let i = 0; i < n; i++) { const up = v < 0; // scrolling back up: shimmer rises from below
+    sparks.push({ x: Math.random() * BW, y: up ? BH + 8 : -8, vx: (Math.random() - .5) * 1.2, vy: (up ? -1 : 1) * (2 + Math.random() * 3.5), r: 1 + Math.random() * 2.2, life: 1 }); } }
+
+/* ---------- Scroll-driven cinematography ---------- */
+const slides = [...document.querySelectorAll(".slide")];
+$("#dots").innerHTML = slides.map(() => "<i></i>").join("");
+const leak = $("#leak");
+function frame() {
+  const vh = innerHeight, y = scrollY; let flare = 0;
+  slides.forEach((s, i) => {
+    const card = s.firstElementChild, top = i * vh;
+    const inn = i === 0 ? 1 : clamp(1 - (top - y) / vh);   // arriving: 0 → 1
+    const out = clamp((y - top) / vh);                      // being covered: 0 → 1
+    const life = clamp((y - top + vh) / (2 * vh));          // whole time on screen: 0 → 1
+    if (inn > 0 && inn < 1) flare = Math.max(flare, Math.sin(inn * Math.PI));
+    if (reduce) { card.querySelectorAll("[data-r]").forEach(el => el.style.opacity = 1); return; }
+    // Depth of field: the slide underneath sinks back, dims and goes soft.
+    card.style.transform = `scale(${1 - out * .08}) translateY(${out * -24}px)`;
+    card.style.filter = out > 0 ? `brightness(${1 - out * .6}) blur(${out * 5}px)` : "none";
+    // Slow camera push on the photograph for as long as the slide is on screen.
+    const img = card.querySelector("[data-kb]");
+    if (img) img.style.transform = `scale(${1.2 - life * .14}) translateY(${(life - .5) * -3}%)`;
+    // Lines arrive one after another, sharpening as they land.
+    const lines = card.querySelectorAll("[data-r]"), n = lines.length;
+    lines.forEach((el, k) => { const p = clamp((inn - (.15 + .45 * k / n)) / .3);
+      el.style.opacity = p; el.style.transform = `translateY(${(1 - p) * 34}px)`; el.style.filter = p < 1 ? `blur(${(1 - p) * 6}px)` : "none"; });
+  });
+  leak.style.opacity = flare * .55;
+  [...$("#dots").children].forEach((d, i) => d.classList.toggle("on", Math.round(y / vh) === i));
+}
+let ticking = false;
+addEventListener("scroll", () => { const v = scrollY - lastY; lastY = scrollY; onScrollMagic(v);
+  if (!ticking) { ticking = true; requestAnimationFrame(() => { ticking = false; frame(); }); } }, { passive: true });
+addEventListener("resize", frame);
+frame();
+
+/* ---------- Music ---------- */
+const audio = new Audio(); audio.loop = true; audio.preload = "auto"; if (CONFIG.music) audio.src = CONFIG.music; audio.volume = .85;
+let musicOn = true, started = false; const mb = $("#music");
+mb.addEventListener("click", () => { musicOn = !musicOn; mb.classList.toggle("muted", !musicOn); mb.setAttribute("aria-label", musicOn ? "Turn music off" : "Turn music on"); musicOn ? audio.play().catch(() => {}) : audio.pause(); });
+document.addEventListener("visibilitychange", () => { if (!started) return; if (document.hidden) audio.pause(); else if (musicOn) audio.play().catch(() => {}); });
+
+/* ---------- Begin: open the letterbox and roll the film ---------- */
+$("#begin").addEventListener("click", () => {
+  if (started) return; started = true;
+  if (CONFIG.music) audio.play().then(() => { mb.hidden = false; }).catch(() => { musicOn = false; mb.classList.add("muted"); mb.hidden = audio.readyState < 2; });
+  navigator.vibrate && navigator.vibrate(25);
+  document.body.classList.add("rolling");
+  $("#intro").classList.add("gone");
+  scrollTo(0, 0);
+  setTimeout(() => { document.body.classList.remove("locked"); $("#intro").remove(); }, reduce ? 0 : 1400);
+  // The first slide's lines come in like opening credits.
+  const lines = slides[0].querySelectorAll("[data-r]");
+  lines.forEach(el => { el.style.opacity = 0; });
+  lines.forEach((el, k) => setTimeout(() => { el.style.transition = "opacity 1.4s ease, transform 1.4s var(--ease), filter 1.4s ease"; el.style.opacity = 1; el.style.transform = "none"; el.style.filter = "none";
+    setTimeout(() => el.style.transition = "", 1500); }, reduce ? 0 : 900 + k * 380));
+});
+// Hold the first slide's credits back until the viewer opens the invitation.
+slides[0].querySelectorAll("[data-r]").forEach(el => { el.style.opacity = 0; el.style.transform = "translateY(30px)"; el.style.filter = "blur(6px)"; });
+
+/* ---------- Countdown ---------- */
+(function () { const t = Date.parse(CONFIG.muhurthamUTC), set = (k, v) => $("#cd-" + k).textContent = v;
+  (function tick() { const s = Math.max(0, Math.floor((t - Date.now()) / 1000));
+    if (s === 0) { $("#count").innerHTML = `<p class="muh" style="margin:0">Today is the day!</p>`; return; }
+    set("d", Math.floor(s / 86400)); set("h", Math.floor(s % 86400 / 3600)); set("m", Math.floor(s % 3600 / 60)); set("s", s % 60); setTimeout(tick, 1000); })(); })();
+
+/* ---------- Calendar & share ---------- */
+const icsEsc = t => String(t).replace(/[,;]/g, "\\$&");
+document.addEventListener("click", e => { const b = e.target.closest(".cal"); if (!b) return; const ev = CONFIG.events[+b.dataset.ev];
+  const stamp = new Date().toISOString().replace(/[-:]/g, "").replace(/\.\d+/, "");
+  const body = ["BEGIN:VCALENDAR", "VERSION:2.0", "PRODID:-//Wedding Invitation//EN", "BEGIN:VEVENT", `UID:${ev.id}@harinath-niharika`, `DTSTAMP:${stamp}`,
+    `DTSTART:${ev.startUTC}`, `DTEND:${ev.endUTC}`, `SUMMARY:Harinath & Niharika: ${ev.title}`, `LOCATION:${icsEsc(ev.venue + ", " + ev.city)}`,
+    `DESCRIPTION:${icsEsc("Directions: " + ev.map)}`, "END:VEVENT", "END:VCALENDAR"].join("\r\n");
+  const a = document.createElement("a"); a.href = URL.createObjectURL(new Blob([body], { type: "text/calendar" })); a.download = `Harinath-Niharika-${ev.title}.ics`;
+  document.body.appendChild(a); a.click(); a.remove(); });
+$("#share").href = "https://wa.me/?text=" + encodeURIComponent("You're invited to the wedding of Harinath & Niharika, 20 December 2026. Open the invitation: " + location.href.split("?")[0]);
+</script>
+</body>
+</html>
